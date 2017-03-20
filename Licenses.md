@@ -32,12 +32,12 @@ github.com/ory-am/fosite                                                        
 github.com/ory-am/hydra                                                                                   Apache License 2.0
 github.com/ory-am/ladon                                                                                   Apache License 2.0
 github.com/pborman/uuid                                                                                   BSD 3-clause "New" or "Revised" License (96%)
-github.com/pelletier/go-buffruneio                                                                        ?
+github.com/pelletier/go-buffruneio                                                                        MIT
 github.com/pelletier/go-toml                                                                              MIT License
 github.com/pkg/errors                                                                                     BSD 2-clause "Simplified" License
 github.com/pkg/profile                                                                                    BSD 2-clause "Simplified" License (97%)
-github.com/rubenv/sql-migrate                                                                             ?
-github.com/rubenv/sql-migrate/sqlparse                                                                    ?
+github.com/rubenv/sql-migrate                                                                             MIT
+github.com/rubenv/sql-migrate/sqlparse                                                                    MIT
 github.com/spf13/afero/mem                                                                                Apache License 2.0 (95%)
 github.com/spf13/cast                                                                                     MIT License
 github.com/spf13/cobra                                                                                    Apache License 2.0 (95%)
@@ -61,5 +61,5 @@ gopkg.in/fatih/pool.v2                                                          
 gopkg.in/gorp.v1                                                                                          MIT License (97%)
 gopkg.in/redis.v5/internal                                                                                BSD 2-clause "Simplified" License
 gopkg.in/tylerb/graceful.v1                                                                               MIT License
-gopkg.in/yaml.v2                                                                                          ? (The Unlicense, 35%)
+gopkg.in/yaml.v2                                                                                          Apache License 2.0
 ```
